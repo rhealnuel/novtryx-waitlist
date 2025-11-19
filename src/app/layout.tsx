@@ -12,7 +12,7 @@ const quicksand = Quicksand({
 
 export const metadata: Metadata = {
   title: "Join the Waitlist | Novtryx - Transform Your Tech Career",
-  description: "Join 5,000+ professionals on the Novtryx waitlist. Get priority access to industry-leading tech courses in Frontend Development, Backend Development, Data Analytics, UI/UX Design, and Mobile Development. Start your journey today.",
+  description: "Join 1,000+ professionals on the Novtryx waitlist. Get priority access to industry-leading tech courses in Frontend Development, Backend Development, Data Analytics, UI/UX Design, and Mobile Development. Start your journey today.",
   keywords: [
     "tech courses",
     "online learning",

@@ -320,7 +320,7 @@ const Page = () => {
           {/* Trust Indicators */}
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
             <div className="bg-white rounded-xl p-6 shadow-sm">
-              <div className="text-3xl font-bold text-[#2100A0] mb-2">5,000+</div>
+              <div className="text-3xl font-bold text-[#2100A0] mb-2">1,000+</div>
               <div className="text-sm text-[#333333]/70">Professionals Registered</div>
             </div>
             <div className="bg-white rounded-xl p-6 shadow-sm">
